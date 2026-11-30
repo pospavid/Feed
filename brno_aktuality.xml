@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:35:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:36:01 +0000</lastBuildDate>
     <item>
       <title>
 
@@ -68,11 +68,6 @@
       <title>Aktuality</title>
       <link>https://cosedeje.brno.cz//aktuality</link>
       <description>Aktuality</description>
-    </item>
-    <item>
-      <title>Co lze vyčíst z dat o jižní Moravě: většina regionu v návštěvnosti rostla</title>
-      <link>https://cosedeje.brno.cz//w/co-lze-vycist-z-dat-o-jizni-morave-vetsina-regionu-v-navstevnosti-rostla</link>
-      <description>Co lze vyčíst z dat o jižní Moravě: většina regionu v návštěvnosti rostla</description>
     </item>
     <item>
       <title>Brno posiluje dialog s ombudsmankou i dětským ombudsmanem</title>
@@ -168,6 +163,11 @@
       <title>Mikuláš míří do Brna. Přinese s sebou diskotéku, bruslení i dílničky</title>
       <link>https://cosedeje.brno.cz//w/mikulas-miri-do-brna-prinese-s-sebou-diskoteku-brusleni-i-dilnicky</link>
       <description>Mikuláš míří do Brna. Přinese s sebou diskotéku, bruslení i dílničky</description>
+    </item>
+    <item>
+      <title>Vánoční Brno je v plné parádě. Kam vyrazit za punčem, dobrotami i zábavou pro děti?</title>
+      <link>https://cosedeje.brno.cz//w/vanocni-brno-je-v-plne-parade-kam-vyrazit-za-puncem-dobrotami-i-zabavou-pro-deti-</link>
+      <description>Vánoční Brno je v plné parádě. Kam vyrazit za punčem, dobrotami i zábavou pro děti?</description>
     </item>
     <item>
       <title>

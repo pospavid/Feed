@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:36:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:08:15 +0000</lastBuildDate>
     <item>
       <title>
 
@@ -70,31 +70,6 @@
       <description>Aktuality</description>
     </item>
     <item>
-      <title>Brno posiluje dialog s ombudsmankou i dětským ombudsmanem</title>
-      <link>https://cosedeje.brno.cz//w/brno-posiluje-dialog-s-ombudsmankou-i-detskym-ombudsmanem</link>
-      <description>Brno posiluje dialog s ombudsmankou i dětským ombudsmanem</description>
-    </item>
-    <item>
-      <title>Brněnský metropolitan č. 12/2026</title>
-      <link>https://cosedeje.brno.cz//w/brnensky-metropolitan-c-12-2026</link>
-      <description>Brněnský metropolitan č. 12/2026</description>
-    </item>
-    <item>
-      <title>Brno otevře nové centrum pro lidi bez domova. Na Kolišti nahradí provizorní buňky</title>
-      <link>https://cosedeje.brno.cz//w/brno-otevre-nove-centrum-pro-lidi-bez-domova-na-kolisti-nahradi-provizorni-bunky</link>
-      <description>Brno otevře nové centrum pro lidi bez domova. Na Kolišti nahradí provizorní buňky</description>
-    </item>
-    <item>
-      <title>Hlasování participativního rozpočtu Dáme na vás finišuje. Zbývá necelý týden</title>
-      <link>https://cosedeje.brno.cz//w/hlasovani-participativniho-rozpoctu-dame-na-vas-miri-do-finise-zbyva-necely-tyden</link>
-      <description>Hlasování participativního rozpočtu Dáme na vás finišuje. Zbývá necelý týden</description>
-    </item>
-    <item>
-      <title>Spolupráci s Tchaj-wanem chce město dál rozvíjet</title>
-      <link>https://cosedeje.brno.cz//w/spolupraci-s-tchaj-wanem-chce-mesto-dal-rozvijet</link>
-      <description>Spolupráci s Tchaj-wanem chce město dál rozvíjet</description>
-    </item>
-    <item>
       <title>Mrazivé počasí se blíží. Město i neziskové organizace jsou připraveny pomoci lidem bez domova přečkat složité období</title>
       <link>https://cosedeje.brno.cz//w/mrazive-pocasi-se-blizi-mesto-i-neziskove-organizace-jsou-pripraveny-pomoci-lidem-bez-domova-preckat-slozite-obdobi</link>
       <description>Mrazivé počasí se blíží. Město i neziskové organizace jsou připraveny pomoci lidem bez domova přečkat složité období</description>
@@ -146,7 +121,7 @@
     </item>
     <item>
       <title>Ulice Veselá a Solniční budou v době vánočních trhů klidnější</title>
-      <link>https://cosedeje.brno.cz//w/vvv</link>
+      <link>https://cosedeje.brno.cz//w/vesela-solnicni</link>
       <description>Ulice Veselá a Solniční budou v době vánočních trhů klidnější</description>
     </item>
     <item>
@@ -168,6 +143,31 @@
       <title>Vánoční Brno je v plné parádě. Kam vyrazit za punčem, dobrotami i zábavou pro děti?</title>
       <link>https://cosedeje.brno.cz//w/vanocni-brno-je-v-plne-parade-kam-vyrazit-za-puncem-dobrotami-i-zabavou-pro-deti-</link>
       <description>Vánoční Brno je v plné parádě. Kam vyrazit za punčem, dobrotami i zábavou pro děti?</description>
+    </item>
+    <item>
+      <title>Masarykova univerzita otevřela MUNI BioPharma Hub za více než 5 miliard korun. Slavnosti se zúčastnil i prezident republiky Petr Pavel</title>
+      <link>https://cosedeje.brno.cz//w/masarykova-univerzita-otevrela-muni-biopharma-hub-za-vice-nez-5-miliard-korun-slavnosti-se-zucastnil-i-prezident-republiky-petr-pavel</link>
+      <description>Masarykova univerzita otevřela MUNI BioPharma Hub za více než 5 miliard korun. Slavnosti se zúčastnil i prezident republiky Petr Pavel</description>
+    </item>
+    <item>
+      <title>Desátý ročník participativního rozpočtu přinesl sedm vítězných projektů, dvě městské části se dočkaly úspěchu vůbec poprvé</title>
+      <link>https://cosedeje.brno.cz//w/desaty-rocnik-participativniho-rozpoctu-prinesl-sedm-viteznych-projektu-dve-mestske-casti-se-dockaly-uspechu-vubec-poprve</link>
+      <description>Desátý ročník participativního rozpočtu přinesl sedm vítězných projektů, dvě městské části se dočkaly úspěchu vůbec poprvé</description>
+    </item>
+    <item>
+      <title>Teplárny Brno otevírají veřejnosti nový dobíjecí hub. Úspěšně otestovaly současné dobíjení 22 elektromobilů</title>
+      <link>https://cosedeje.brno.cz//w/teplarny-brno-oteviraji-verejnosti-novy-dobijeci-hub-uspesne-otestovaly-soucasne-dobijeni-22-elektromobilu-1</link>
+      <description>Teplárny Brno otevírají veřejnosti nový dobíjecí hub. Úspěšně otestovaly současné dobíjení 22 elektromobilů</description>
+    </item>
+    <item>
+      <title>Voda v Brně zůstává mezi nejlevnějšími, i když příští rok mírně zdraží</title>
+      <link>https://cosedeje.brno.cz//w/voda-v-brne-zustava-mezi-nejlevnejsimi-i-kdyz-pristi-rok-mirne-zdrazi</link>
+      <description>Voda v Brně zůstává mezi nejlevnějšími, i když příští rok mírně zdraží</description>
+    </item>
+    <item>
+      <title>Náklady spojené s prodlouženou uzavírkou Pisáreckých tunelů bude město požadovat po Ředitelství silnic a dálnic</title>
+      <link>https://cosedeje.brno.cz//w/naklady-spojene-s-prodlouzenou-uzavirkou-pisareckych-tunelu-bude-mesto-pozadovat-po-reditelstvi-silnic-a-dalnic</link>
+      <description>Náklady spojené s prodlouženou uzavírkou Pisáreckých tunelů bude město požadovat po Ředitelství silnic a dálnic</description>
     </item>
     <item>
       <title>

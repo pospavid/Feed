@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Wed, 02 Dec 2026 05:08:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:32:58 +0000</lastBuildDate>
     <item>
       <title>
 
@@ -70,36 +70,6 @@
       <description>Aktuality</description>
     </item>
     <item>
-      <title>Mrazivé počasí se blíží. Město i neziskové organizace jsou připraveny pomoci lidem bez domova přečkat složité období</title>
-      <link>https://cosedeje.brno.cz//w/mrazive-pocasi-se-blizi-mesto-i-neziskove-organizace-jsou-pripraveny-pomoci-lidem-bez-domova-preckat-slozite-obdobi</link>
-      <description>Mrazivé počasí se blíží. Město i neziskové organizace jsou připraveny pomoci lidem bez domova přečkat složité období</description>
-    </item>
-    <item>
-      <title>Projektovou dokumentaci k přestavbě křižovatky v Králově Poli zpracuje společnost AFRY CZ</title>
-      <link>https://cosedeje.brno.cz//w/projektovou-dokumentaci-k-prestavbe-krizovatky-v-kralove-poli-zpracuje-spolecnost-afry-cz</link>
-      <description>Projektovou dokumentaci k přestavbě křižovatky v Králově Poli zpracuje společnost AFRY CZ</description>
-    </item>
-    <item>
-      <title>Méně aut, více zeleně a průchodnější trasy. Město hledá podobu nového přednádraží a Benešovy</title>
-      <link>https://cosedeje.brno.cz//w/mene-aut-vice-zelene-a-pruchodnejsi-trasy-mesto-hleda-podobu-noveho-prednadrazi-a-benesovy</link>
-      <description>Méně aut, více zeleně a průchodnější trasy. Město hledá podobu nového přednádraží a Benešovy</description>
-    </item>
-    <item>
-      <title>Brno i nadále zachová dotaci na roční šalinkartu</title>
-      <link>https://cosedeje.brno.cz//w/brno-i-nadale-zachova-dotaci-na-rocni-salinkartu</link>
-      <description>Brno i nadále zachová dotaci na roční šalinkartu</description>
-    </item>
-    <item>
-      <title>Radní projednali návrh rozpočtu města Brna na rok 2027</title>
-      <link>https://cosedeje.brno.cz//w/radni-projednali-navrh-rozpoctu-mesta-brna-na-rok-2027</link>
-      <description>Radní projednali návrh rozpočtu města Brna na rok 2027</description>
-    </item>
-    <item>
-      <title>Fotbalový stadion za Lužánkami: Radní projednali další postup</title>
-      <link>https://cosedeje.brno.cz//w/fotbalovy-stadion-za-luzankami-radni-projednali-dalsi-postup</link>
-      <description>Fotbalový stadion za Lužánkami: Radní projednali další postup</description>
-    </item>
-    <item>
       <title>Město vypíše výběrové řízení na ředitele či ředitelku Kanceláře architekta města Brna</title>
       <link>https://cosedeje.brno.cz//w/mesto-vypise-vyberove-rizeni-na-reditele-ci-reditelku-kancelare-architekta-mesta-brna</link>
       <description>Město vypíše výběrové řízení na ředitele či ředitelku Kanceláře architekta města Brna</description>
@@ -128,6 +98,11 @@
       <title>Vánoční strom se rozzáří, kluziště otevřou. Brno vítá advent</title>
       <link>https://cosedeje.brno.cz//w/vanocni-strom-se-rozzari-kluziste-otevrou-brno-vita-advent</link>
       <description>Vánoční strom se rozzáří, kluziště otevřou. Brno vítá advent</description>
+    </item>
+    <item>
+      <title>Festival Life! přilákal na brněnské výstaviště téměř 24 000 návštěvníků. Pět pavilonů ovládly videohry, sportovní soutěže i taneční show</title>
+      <link>https://cosedeje.brno.cz//w/festival-life-prilakal-na-brnenske-vystaviste-temer-24-000-navstevniku-pet-pavilonu-ovladly-videohry-sportovni-souteze-i-tanecni-show</link>
+      <description>Festival Life! přilákal na brněnské výstaviště téměř 24 000 návštěvníků. Pět pavilonů ovládly videohry, sportovní soutěže i taneční show</description>
     </item>
     <item>
       <title>Ředitel Martin Mikš požádal o uvolnění z funkce generálního ředitele společnosti STAREZ - SPORT. Jsou za tím především osobní a zdravotní důvody</title>
@@ -168,6 +143,31 @@
       <title>Náklady spojené s prodlouženou uzavírkou Pisáreckých tunelů bude město požadovat po Ředitelství silnic a dálnic</title>
       <link>https://cosedeje.brno.cz//w/naklady-spojene-s-prodlouzenou-uzavirkou-pisareckych-tunelu-bude-mesto-pozadovat-po-reditelstvi-silnic-a-dalnic</link>
       <description>Náklady spojené s prodlouženou uzavírkou Pisáreckých tunelů bude město požadovat po Ředitelství silnic a dálnic</description>
+    </item>
+    <item>
+      <title>Zájem o rodičovské vouchery stoupá. Čtvrtý ročník projektu je na spadnutí</title>
+      <link>https://cosedeje.brno.cz//w/zajem-o-rodicovske-vouchery-stoupa-ctvrty-rocnik-projektu-je-na-spadnuti</link>
+      <description>Zájem o rodičovské vouchery stoupá. Čtvrtý ročník projektu je na spadnutí</description>
+    </item>
+    <item>
+      <title>Sportovní dotace míří na mezinárodní soutěže i volnočasové aktivity</title>
+      <link>https://cosedeje.brno.cz//w/sportovni-dotace-miri-na-mezinarodni-souteze-i-volnocasove-aktivity</link>
+      <description>Sportovní dotace míří na mezinárodní soutěže i volnočasové aktivity</description>
+    </item>
+    <item>
+      <title>Na vytváření zelených střech směřují další dotace</title>
+      <link>https://cosedeje.brno.cz//w/na-vytvareni-zelenych-strech-smeruji-dalsi-dotace</link>
+      <description>Na vytváření zelených střech směřují další dotace</description>
+    </item>
+    <item>
+      <title>Město hledá zhotovitele projektové dokumentace k terminálu ve Starém Lískovci</title>
+      <link>https://cosedeje.brno.cz//w/mesto-hleda-zhotovitele-projektove-dokumentace-k-terminalu-ve-starem-liskovci</link>
+      <description>Město hledá zhotovitele projektové dokumentace k terminálu ve Starém Lískovci</description>
+    </item>
+    <item>
+      <title>Nový vstup do brněnské zoo a mateřská škola – město začíná hledat projektanta pro rozvoj oblasti Dolní louky</title>
+      <link>https://cosedeje.brno.cz//w/novy-vstup-do-brnenske-zoo-a-materska-skola-mesto-zacina-hledat-projektanta-pro-rozvoj-oblasti-dolni-louky</link>
+      <description>Nový vstup do brněnské zoo a mateřská škola – město začíná hledat projektanta pro rozvoj oblasti Dolní louky</description>
     </item>
     <item>
       <title>

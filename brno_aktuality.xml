@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Mon, 07 Dec 2026 21:06:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 19:51:40 +0000</lastBuildDate>
     <item>
       <title>
 
@@ -68,16 +68,6 @@
       <title>Aktuality</title>
       <link>https://cosedeje.brno.cz//aktuality</link>
       <description>Aktuality</description>
-    </item>
-    <item>
-      <title>Ulice Veselá a Solniční budou v době vánočních trhů klidnější</title>
-      <link>https://cosedeje.brno.cz//w/vesela-solnicni</link>
-      <description>Ulice Veselá a Solniční budou v době vánočních trhů klidnější</description>
-    </item>
-    <item>
-      <title>Vánoční strom se rozzáří, kluziště otevřou. Brno vítá advent</title>
-      <link>https://cosedeje.brno.cz//w/vanocni-strom-se-rozzari-kluziste-otevrou-brno-vita-advent</link>
-      <description>Vánoční strom se rozzáří, kluziště otevřou. Brno vítá advent</description>
     </item>
     <item>
       <title>Festival Life! přilákal na brněnské výstaviště téměř 24 000 návštěvníků. Pět pavilonů ovládly videohry, sportovní soutěže i taneční show</title>
@@ -168,6 +158,16 @@
       <title>Vánoční dárky, které jen tak někdo nemá</title>
       <link>https://cosedeje.brno.cz//w/vanocni-darky-ktere-jen-tak-nekdo-nema</link>
       <description>Vánoční dárky, které jen tak někdo nemá</description>
+    </item>
+    <item>
+      <title>Jak se bude jezdit a žít na nové Trnité? Zjistíte v Urban centru</title>
+      <link>https://cosedeje.brno.cz//w/jak-se-bude-jezdit-a-zit-na-nove-trnite-zjistite-v-urban-centru</link>
+      <description>Jak se bude jezdit a žít na nové Trnité? Zjistíte v Urban centru</description>
+    </item>
+    <item>
+      <title>Důstojná připomínka 1 107 lidských osudů. Brno odhalilo pietní místo věnované obětem komunismu</title>
+      <link>https://cosedeje.brno.cz//w/dustojna-pripominka-1-107-lidskych-osudu-brno-odhalilo-pietni-misto-venovane-obetem-komunismu</link>
+      <description>Důstojná připomínka 1 107 lidských osudů. Brno odhalilo pietní místo věnované obětem komunismu</description>
     </item>
     <item>
       <title>

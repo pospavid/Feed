@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Sun, 13 Dec 2026 23:17:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:10:53 +0000</lastBuildDate>
     <item>
       <title>
 
@@ -68,21 +68,6 @@
       <title>Aktuality</title>
       <link>https://cosedeje.brno.cz//aktuality</link>
       <description>Aktuality</description>
-    </item>
-    <item>
-      <title>Důstojná připomínka 1 107 lidských osudů. Brno odhalilo pietní místo věnované obětem komunismu</title>
-      <link>https://cosedeje.brno.cz//w/dustojna-pripominka-1-107-lidskych-osudu-brno-odhalilo-pietni-misto-venovane-obetem-komunismu</link>
-      <description>Důstojná připomínka 1 107 lidských osudů. Brno odhalilo pietní místo věnované obětem komunismu</description>
-    </item>
-    <item>
-      <title>Brno přidá další milion na podporu předplatních jízdenek MHD</title>
-      <link>https://cosedeje.brno.cz//w/brno-prida-dalsi-milion-na-podporu-predplatnich-jizdenek-mhd</link>
-      <description>Brno přidá další milion na podporu předplatních jízdenek MHD</description>
-    </item>
-    <item>
-      <title>Výstavba nové správní budovy na Ústředním hřbitově by měla začít příští rok</title>
-      <link>https://cosedeje.brno.cz//w/vystavba-nove-spravni-budovy-na-ustrednim-hrbitove-by-mela-zacit-pristi-rok</link>
-      <description>Výstavba nové správní budovy na Ústředním hřbitově by měla začít příští rok</description>
     </item>
     <item>
       <title>Brno chce podpořit technologické startupy. Do fondu JIC Ventures 2 plánuje vložit 40 milionů korun</title>
@@ -155,9 +140,9 @@
       <description>Tvořte, nakupujte, bruslete! Brno láká na víkendové akce</description>
     </item>
     <item>
-      <title>Hackerský útok omezil státní systémy, některé služby magistrátu fungují omezeně nebo vůbec</title>
+      <title>AKTUALIZACE: Všechny služby magistrátu už jsou po hackerském útoku obnoveny</title>
       <link>https://cosedeje.brno.cz//w/hackersky-utok-omezil-statni-systemy-nektere-sluzby-magistratu-funguji-omezene-nebo-vubec</link>
-      <description>Hackerský útok omezil státní systémy, některé služby magistrátu fungují omezeně nebo vůbec</description>
+      <description>AKTUALIZACE: Všechny služby magistrátu už jsou po hackerském útoku obnoveny</description>
     </item>
     <item>
       <title>Město zpracovává rozhodnutí o nejvyšší dotaci v historii Brna. S výstavbou další části protipovodňových opatření chce začít v příštím roce</title>
@@ -168,6 +153,21 @@
       <title>Od péče o pacienty po obnovu krajiny. Křesadlo ocenilo osm dobrovolnických osobností</title>
       <link>https://cosedeje.brno.cz//w/od-pece-o-pacienty-po-obnovu-krajiny-kresadlo-ocenilo-osm-dobrovolnickych-osobnosti</link>
       <description>Od péče o pacienty po obnovu krajiny. Křesadlo ocenilo osm dobrovolnických osobností</description>
+    </item>
+    <item>
+      <title>Za výkop hrobů lidé zaplatí příští rok stejně jako letos</title>
+      <link>https://cosedeje.brno.cz//w/za-vykop-hrobu-lide-zaplati-pristi-rok-stejne-jako-letos</link>
+      <description>Za výkop hrobů lidé zaplatí příští rok stejně jako letos</description>
+    </item>
+    <item>
+      <title>Ceny v roce 2027: zdraží voda a topení, sazby za odvoz odpadu, rezidentní parkování nebo jízdné zůstanou při starém</title>
+      <link>https://cosedeje.brno.cz//w/ceny-v-roce-2027-zdrazi-voda-a-topeni-sazby-za-odvoz-odpadu-rezidentni-parkovani-nebo-jizdne-zustanou-pri-starem</link>
+      <description>Ceny v roce 2027: zdraží voda a topení, sazby za odvoz odpadu, rezidentní parkování nebo jízdné zůstanou při starém</description>
+    </item>
+    <item>
+      <title>Brno Ph.D. Talent 2026: Brno podpoří novou generaci vědců</title>
+      <link>https://cosedeje.brno.cz//w/brno-ph-d-talent-2026-brno-podpori-novou-generaci-vedcu</link>
+      <description>Brno Ph.D. Talent 2026: Brno podpoří novou generaci vědců</description>
     </item>
     <item>
       <title>

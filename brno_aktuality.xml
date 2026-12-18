@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:05:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:28:57 +0000</lastBuildDate>
     <item>
       <title>
 
@@ -68,16 +68,6 @@
       <title>Aktuality</title>
       <link>https://cosedeje.brno.cz//aktuality</link>
       <description>Aktuality</description>
-    </item>
-    <item>
-      <title>AKTUALIZACE: Všechny služby magistrátu už jsou po hackerském útoku obnoveny</title>
-      <link>https://cosedeje.brno.cz//w/hackersky-utok-omezil-statni-systemy-nektere-sluzby-magistratu-funguji-omezene-nebo-vubec</link>
-      <description>AKTUALIZACE: Všechny služby magistrátu už jsou po hackerském útoku obnoveny</description>
-    </item>
-    <item>
-      <title>Město zpracovává rozhodnutí o nejvyšší dotaci v historii Brna. S výstavbou další části protipovodňových opatření chce začít v příštím roce</title>
-      <link>https://cosedeje.brno.cz//w/mesto-zpracovava-rozhodnuti-o-nejvyssi-dotaci-v-historii-brna-s-vystavbou-dalsi-casti-protipovodnovych-opatreni-chce-zacit-v-pristim-roce</link>
-      <description>Město zpracovává rozhodnutí o nejvyšší dotaci v historii Brna. S výstavbou další části protipovodňových opatření chce začít v příštím roce</description>
     </item>
     <item>
       <title>Od péče o pacienty po obnovu krajiny. Křesadlo ocenilo osm dobrovolnických osobností</title>
@@ -168,6 +158,16 @@
       <title>Cyklostezky, ozeleněný kampus i denní stacionář pro lidi s autismem. Řídicí výbor Brněnské metropolitní oblasti podpořil na dnešním zasedání projekty za 163 milionů korun</title>
       <link>https://cosedeje.brno.cz//w/cyklostezky-ozeleneny-kampus-i-denni-stacionar-pro-lidi-s-autismem-ridici-vybor-brnenske-metropolitni-oblasti-podporil-na-dnesnim-zasedani-projekty-za-163-milionu-korun</link>
       <description>Cyklostezky, ozeleněný kampus i denní stacionář pro lidi s autismem. Řídicí výbor Brněnské metropolitní oblasti podpořil na dnešním zasedání projekty za 163 milionů korun</description>
+    </item>
+    <item>
+      <title>Doručovatelé nestíhají? Tyhle lokální dárky pořídíte přímo v Brně</title>
+      <link>https://cosedeje.brno.cz//w/dorucovatele-nestihaji-tyhle-lokalni-darky-poridite-primo-v-brne</link>
+      <description>Doručovatelé nestíhají? Tyhle lokální dárky pořídíte přímo v Brně</description>
+    </item>
+    <item>
+      <title>Poslední předvánoční víkend: spojte adventní atmosféru s nevšedními zážitky</title>
+      <link>https://cosedeje.brno.cz//w/posledni-predvanocni-vikend-spojte-adventni-atmosferu-s-nevsednimi-zazitky</link>
+      <description>Poslední předvánoční víkend: spojte adventní atmosféru s nevšedními zážitky</description>
     </item>
     <item>
       <title>

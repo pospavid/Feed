@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Mon, 21 Dec 2026 17:21:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:22:59 +0000</lastBuildDate>
     <item>
       <title>
 
@@ -68,11 +68,6 @@
       <title>Aktuality</title>
       <link>https://cosedeje.brno.cz//aktuality</link>
       <description>Aktuality</description>
-    </item>
-    <item>
-      <title>Za výkop hrobů lidé zaplatí příští rok stejně jako letos</title>
-      <link>https://cosedeje.brno.cz//w/za-vykop-hrobu-lide-zaplati-pristi-rok-stejne-jako-letos</link>
-      <description>Za výkop hrobů lidé zaplatí příští rok stejně jako letos</description>
     </item>
     <item>
       <title>Ceny v roce 2027: zdraží voda a topení, sazby za odvoz odpadu, rezidentní parkování nebo jízdné zůstanou při starém</title>
@@ -168,6 +163,11 @@
       <title>Jak bude o Vánocích fungovat magistrát?</title>
       <link>https://cosedeje.brno.cz//w/jak-bude-o-vanocich-fungovat-magistrat-</link>
       <description>Jak bude o Vánocích fungovat magistrát?</description>
+    </item>
+    <item>
+      <title>Chcete přilepšit kachnám? Rohlíky nechte doma</title>
+      <link>https://cosedeje.brno.cz//w/chcete-prilepsit-kachnam-rohliky-nechte-doma</link>
+      <description>Chcete přilepšit kachnám? Rohlíky nechte doma</description>
     </item>
     <item>
       <title>

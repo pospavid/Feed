@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:14:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 18:16:48 +0000</lastBuildDate>
     <item>
       <title>
 
@@ -68,11 +68,6 @@
       <title>Aktuality</title>
       <link>https://cosedeje.brno.cz//aktuality</link>
       <description>Aktuality</description>
-    </item>
-    <item>
-      <title>Brno Ph.D. Talent 2026: Brno podpoří novou generaci vědců</title>
-      <link>https://cosedeje.brno.cz//w/brno-ph-d-talent-2026-brno-podpori-novou-generaci-vedcu</link>
-      <description>Brno Ph.D. Talent 2026: Brno podpoří novou generaci vědců</description>
     </item>
     <item>
       <title>Brno má rozpočet na rok 2027, nově pojmenované ulice a další laureáty Cen města Brna</title>
@@ -168,6 +163,11 @@
       <title>Co dělat v Brně o svátcích a po nich</title>
       <link>https://cosedeje.brno.cz//w/co-delat-v-brne-o-svatcich-a-po-nich</link>
       <description>Co dělat v Brně o svátcích a po nich</description>
+    </item>
+    <item>
+      <title>Scalu čeká první fáze rekonstrukce, naposledy bude promítat na Silvestra</title>
+      <link>https://cosedeje.brno.cz//w/scalu-ceka-prvni-faze-rekonstrukce-naposledy-bude-promitat-na-silvestra</link>
+      <description>Scalu čeká první fáze rekonstrukce, naposledy bude promítat na Silvestra</description>
     </item>
     <item>
       <title>
